@@ -1,5 +1,5 @@
 {
   "format": 1,
-  "relay_url": "wss://utopia-tapered-polka.ngrok-free.dev/ws",
-  "friends_url": "wss://utopia-tapered-polka.ngrok-free.dev/ws"
+  "relay_url": "wss://game.genogames.kr/ws",
+  "friends_url": "wss://game.genogames.kr/ws"
 }
