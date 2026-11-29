@@ -2,6 +2,6 @@
   "format": 1,
   "relay_url": "wss://game.genogames.kr/ws",
   "friends_url": "wss://game.genogames.kr/ws",
-  "snapshot_speed": 5,
-  "snapshot_classic": 5
+  "snapshot_speed": 7,
+  "snapshot_classic": 7
 }
